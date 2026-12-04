@@ -1,0 +1,24 @@
+# Local configuration and secrets
+.env
+*.env
+
+# SQLite database files
+*.db
+*.db-shm
+*.db-wal
+
+# Go build output and coverage
+/pizza-tracker
+work/
+*.exe
+*.test
+*.out
+coverage.out
+
+# IDE and OS files
+.vscode/
+.idea/
+*.user
+*.suo
+Thumbs.db
+Desktop.ini
